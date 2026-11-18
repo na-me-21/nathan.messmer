@@ -169,8 +169,6 @@ ul li::marker {
 }
 
 .item-header {
-    display: flex;
-    justify-content: space-between;
     align-items: baseline;
     margin-bottom: 5px;
 }
@@ -185,7 +183,6 @@ ul li::marker {
     color: #0056b3; /* Bleu pour les dates */
     font-weight: bold;
     font-size: 0.9em;
-    text-align: right;
 }
 
 /* Précisions de niveaux (Compétences) */
